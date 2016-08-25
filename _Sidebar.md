@@ -1,4 +1,4 @@
-# GUIDE
+# Contents
 ## General concepts
 ## Scene setup
 ## Scripts reference
@@ -6,6 +6,7 @@
 ### Destruction
 ### Gameplay
 * Camera Follow
+
 ### Movement
 ### Conditions
 * Area conditions
