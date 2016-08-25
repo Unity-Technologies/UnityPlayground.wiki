@@ -10,7 +10,7 @@
 * Camera Follow
 
 ### Movement
-### [Conditions](https://github.com/UnityTechnologies/wiki/Conditions)
+### [Conditions](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Conditions)
 * Area conditions
 * Collision condition
 * Key condition
