@@ -19,6 +19,6 @@
 * Collision condition
 * Key condition
 
-### Actions
+### [Gameplay Actions](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Gameplay-Actions)
 * Consume Resource
 * Create Object
