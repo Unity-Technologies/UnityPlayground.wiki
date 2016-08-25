@@ -1,6 +1,7 @@
-### Triggers
-* Area triggers
-* Key trigger
+### Conditions
+* Area conditions
+* Collision condition
+* Key condition
 
 ### Actions
 * Consume Resource
