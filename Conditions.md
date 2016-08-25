@@ -1,6 +1,6 @@
 In the context of this project, **Conditions** are components that verify if a specific condition occurs and, if so, produce some effect. In programming terms they could be seen as _if statements_, where a condition is evaluated, and if positive the resulting code is executed.
 
-![](https://dl.dropboxusercontent.com/u/69dr0vgmutpbq5s/ConditionInspector.png)
+![ConditionInspector](https://dl.dropboxusercontent.com/u/4245674/variousimages_dontdelete/PlaygroundProject/ConditionInspector.png)
 
 Conditions can verify different things (collisions, triggers, the press of a key...) but they all share the actions block, where the developer can hook the resulting actions.
 
