@@ -1,1 +1,0 @@
-This page explains everything about the Trigger scripts (WIP).
