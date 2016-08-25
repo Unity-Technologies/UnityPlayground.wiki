@@ -2,13 +2,13 @@ In the context of this project, **Conditions** are components that verify if a s
 
 ![ConditionInspector](https://dl.dropboxusercontent.com/u/4245674/variousimages_dontdelete/PlaygroundProject/ConditionInspector.png)
 
-Conditions can verify different things (collisions, triggers, the press of a key...) but they all share the actions block, where the developer can hook the resulting actions.
+Conditions can be of many different types (collisions, triggers, the press of a key... see the sidebar for details) but they all share the Actions block, where the developer can hook the actions they wish to happen when the condition is verified. All **Conditions** are contained in the `Scripts/Conditions` folder.
 
 ##Resulting Actions
 The effects a **Condition** can produce can be 1 or more, and belong to two types: **Gameplay Actions** and normal [UnityEvents](https://docs.unity3d.com/ScriptReference/Events.UnityEvent.html) (here dubbed _Custom events_).
 
 ###Gameplay Actions
-**Gameplay Actions** are special scripts that reside in the `/Actions` folder. They mostly perform one action, but they don't do anything on their own unless a **Condition** invokes them. To hook a **Gameplay Action** to a **Condition**, developers need to add one of the **Gameplay Action** components to the object, then add a slot with the `+` button in the Gameplay Actions block, and finally drag the component in the newly created slot.
+**Gameplay Actions** are special scripts that mostly perform one action, but they don't do anything on their own unless a **Condition** invokes them. To hook a **Gameplay Action** to a **Condition**, developers need to add one of the **Gameplay Action** components to the object, then add a slot with the `+` button in the Gameplay Actions block, and finally drag the component in the newly created slot.
 
 ###Custom Actions
 By ticking the _Use custom actions_ checkbox, another block will appear which allows the developer to hook any method to the **Condition**, just like you would do with a normal [UnityEvent](https://docs.unity3d.com/ScriptReference/Events.UnityEvent.html).
