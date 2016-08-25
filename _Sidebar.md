@@ -4,12 +4,16 @@
 * Tags
 
 ## Scripts reference
+
 ### Creation
+
 ### Destruction
+
 ### Gameplay
 * Camera Follow
 
 ### Movement
+
 ### [Conditions](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Conditions)
 * Area conditions
 * Collision condition
