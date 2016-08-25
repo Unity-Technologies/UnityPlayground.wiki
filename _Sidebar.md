@@ -1,6 +1,6 @@
 # Triggers
-## Area triggers
-## Key trigger
+- Area triggers
+- Key trigger
 # Actions
-## Consume Resource
-## Create Object
+- Consume Resource
+- Create Object
