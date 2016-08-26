@@ -1,4 +1,6 @@
 # Contents
+* Wiki home
+
 ## General concepts
 * Scene setup
 * Tags
