@@ -1,9 +1,11 @@
 # Contents
 * [Wiki home](https://github.com/UnityTechnologies/PlaygroundProject/wiki)
+* [Quickstart](/Quickstart)
 
 ## General concepts
-* Scene setup
 * [Tags](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Tags)
+* [User Interface](https://github.com/UnityTechnologies/PlaygroundProject/wiki/User-Interface)
+* [Graphics](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Graphics)
 
 ## Scripts
 
