@@ -3,9 +3,9 @@
 
 ## General concepts
 * Scene setup
-* [Tags](https://github.com/UnityTechnologies/PlaygroundProject/wiki/)
+* [Tags](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Tags)
 
-## Scripts reference
+## Scripts
 
 ### [Attributes](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Attributes)
 * [Bullet](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Bullet-Attribute)
