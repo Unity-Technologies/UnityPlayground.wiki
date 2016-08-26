@@ -1,6 +1,6 @@
 # Contents
 * [Wiki home](https://github.com/UnityTechnologies/PlaygroundProject/wiki)
-* [Quickstart](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Quickstart)
+* [Quick Start](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Quick-Start)
 
 ## General concepts
 * [Tags](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Tags)
