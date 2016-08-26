@@ -1,5 +1,5 @@
 # Contents
-* Wiki home
+* [Wiki home](https://github.com/UnityTechnologies/PlaygroundProject/wiki)
 
 ## General concepts
 * Scene setup
