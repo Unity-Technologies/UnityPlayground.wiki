@@ -3,7 +3,7 @@
 
 ## General concepts
 * Scene setup
-* Tags
+* [Tags](https://github.com/UnityTechnologies/PlaygroundProject/wiki/)
 
 ## Scripts reference
 
@@ -11,8 +11,13 @@
 
 ### Destruction
 
-### Gameplay
-* Camera Follow
+### [Attributes](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Attributes)
+* [Bullet](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Bullet-Attribute)
+* [Collectable](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Collectable-Attribute)
+* [Destroy For Score](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Destroy-For-Score-Attribute)
+* [Health System](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Health-System-Attribute)
+* [Modify Health](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Modify-Health-Attribute)
+* [Resource](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Resource-Attribute)
 
 ### Movement
 
