@@ -1,0 +1,1 @@
+This project contains graphic assets taken from [Kenney.nl](http://www.kenney.nl). Nevertheless, it can work with any kind of 2D graphic assets so feel free to swap them with your resources. Just make sure to provide variety to allow many types of game genres.
