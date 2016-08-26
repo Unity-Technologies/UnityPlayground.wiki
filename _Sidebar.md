@@ -30,7 +30,15 @@
 * [Teleport](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Teleport-Action)
 
 ### [Movement scripts](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Movement-Scripts)
+* Auto Move
+* Auto Move Towards Player
+* Auto Rotation
+* Camera Follow
+* Jump
+* Move With Arrows
+* Push With Button
+* Rotate With Arrows
 
-### Creation
+### [Creation scripts]([Movement scripts](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Creation-Scripts))
 
-### Destruction
+### [Destruction scripts]([Movement scripts](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Destruction-Scripts))
