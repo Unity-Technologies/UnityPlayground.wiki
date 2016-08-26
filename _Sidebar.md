@@ -7,10 +7,6 @@
 
 ## Scripts reference
 
-### Creation
-
-### Destruction
-
 ### [Attributes](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Attributes)
 * [Bullet](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Bullet-Attribute)
 * [Collectable](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Collectable-Attribute)
@@ -18,8 +14,6 @@
 * [Health System](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Health-System-Attribute)
 * [Modify Health](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Modify-Health-Attribute)
 * [Resource](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Resource-Attribute)
-
-### Movement
 
 ### [Conditions](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Conditions)
 * Area conditions
@@ -32,3 +26,9 @@
 * [Destroy](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Destroy-Action)
 * [Load Level](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Load-Level-Action)
 * [Teleport](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Teleport-Action)
+
+### Movement
+
+### Creation
+
+### Destruction
