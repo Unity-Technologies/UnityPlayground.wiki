@@ -1,0 +1,1 @@
+This Action can be used to create a new object from a prefab. The developer can decide the position where the object is created.
