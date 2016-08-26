@@ -29,7 +29,7 @@
 * [Load Level](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Load-Level-Action)
 * [Teleport](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Teleport-Action)
 
-### Movement
+### [Movement scripts](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Movement-Scripts)
 
 ### Creation
 
