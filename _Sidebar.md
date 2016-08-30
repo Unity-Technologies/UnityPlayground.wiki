@@ -1,6 +1,7 @@
 # Contents
 * [Wiki home](https://github.com/UnityTechnologies/PlaygroundProject/wiki)
 * [Quick start](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Quick-Start)
+* [Coding conventions](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Coding-Conventions)
 
 ## General concepts
 * [Tags](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Tags)
