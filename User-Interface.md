@@ -11,9 +11,9 @@ The UI needs to be setup so that it knows whether to show 1P or 2P UI. 1P UI sho
 *The Inspector of the UI prefab*
 
 There can be three game modes:
-* Score - here you can set a maximum score that will show a "P1 Won the Game" sort of message on screen. If the game is 2P, the UI will show the scores (useful for sport games).
-* Health - no winning condition, but the game will show a game over screen when the player dies. If the game is 2P, the UI will show the health (useful for competitive, deathmatch shooting games).
-* Endess - no winning condition, but you can still if the Players have health (through the [HealthSystemAttribute](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Health-System-Attribute) script). The UI will show Scores.
+* **Score** - here you can set a maximum score that will show a "P1 Won the Game" sort of message on screen. If the game is 2P, the UI will show the scores (useful for sport games).
+* **Health** - no winning condition, but the game will show a game over screen when the player dies. If the game is 2P, the UI will show the health (useful for competitive, deathmatch shooting games).
+* **Endess** - no winning condition, but you can still if the Players have health (through the [HealthSystemAttribute](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Health-System-Attribute) script). The UI will show Scores.
 
 ## Resources system
 
