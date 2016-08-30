@@ -5,6 +5,6 @@ Read more about scripting on the [Scripts](https://github.com/UnityTechnologies/
 
 The `/Sprites` and `/Particles` folders contain graphic assets which could be used to compose the scene, but the developers are free to import new graphics if they so desire.
 
-Scripts are in the `/Scripts` folder, organised by category. Most of them should work out of the box, although some require objects to be tagged in a specific way to work. For instance, `/Attributes/HealthSystemAttribute.cs` requires the object to be tagged as "Player" in order to show the health in the UI, or "Player2" in the case of a 2-P game (read more about them on the [Tags](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Tags) page).
+Scripts are in the `/Scripts` folder, organised by category. Most of them should work out of the box, although some require objects to be tagged in a specific way to work. For instance, `/Attributes/HealthSystemAttribute.cs` requires the object to be tagged as "Player" in order to show the health in the UI (read more about them on the [Tags](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Tags) page).
 
 [HowTo Video](https://drive.google.com/open?id=0B1E6a0_U02JjdWh0R1d1LWJKa2M)
