@@ -1,1 +1,3 @@
 **Collectable Attribute** is used (in conjunction with a Trigger Collider) to make an object collectable and assign a point to the player who touches it. Useful for creating coins, gems, and other objects who contribute to the user score.
+
+**Warning:** don't forget to put the [User Interface](https://github.com/UnityTechnologies/PlaygroundProject/wiki/User-Interface) on the scene to visualise the changes in score!
