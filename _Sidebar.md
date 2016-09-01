@@ -19,9 +19,9 @@
 * [Resource](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Resource-Attribute)
 
 ### [Conditions](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Conditions)
-* Area conditions
-* Collision condition
-* Key condition
+* [Area Conditions](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Area-Conditions)
+* [Collision Conditions](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Collision-Conditions)
+* [Key Press Conditions](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Key-Press-Conditions)
 
 ### [Gameplay Actions](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Gameplay-Actions)
 * [Consume Resource](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Consume-Resource-Action)
@@ -31,15 +31,18 @@
 * [Teleport](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Teleport-Action)
 
 ### [Movement scripts](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Movement-Scripts)
-* Auto Move
-* Auto Move Towards Player
-* Auto Rotation
-* Camera Follow
-* Jump
-* Move With Arrows
-* Push With Button
-* Rotate With Arrows
+* [Auto Move](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Auto-Move)
+* [Auto Move Towards Player](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Auto-Move-Towards-Player)
+* [Auto Rotation](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Auto-Rotation)
+* [Camera Follow](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Camera-Follow)
+* [Jump](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Jump)
+* [Move With Arrows](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Move-With-Arrows)
+* [Push With Button](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Push-With-Buttons)
+* [Rotate With Arrows](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Rotate-With-Arrows)
 
 ### [Creation scripts]([Movement scripts](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Creation-Scripts))
+* [Auto Object Spawner](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Auto-Object-Spawner)
+* [Object Shooter](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Object-Shooter)
 
 ### [Destruction scripts]([Movement scripts](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Destruction-Scripts))
+* [Timed Self Destruct](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Timed-Self-Destruct)
