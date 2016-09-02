@@ -1,6 +1,6 @@
 In the context of this project, **Conditions** are components that verify if a specific condition occurs and, if so, produce some effect. In programming terms they could be seen as _if statements_, where a condition is evaluated, and if positive the resulting code is executed.
 
-![ConditionInspector](https://dl.dropboxusercontent.com/u/4245674/variousimages_dontdelete/PlaygroundProject/ConditionInspector.png)  
+![ConditionInspector](https://dl.dropboxusercontent.com/u/4245674/variousimages_dontdelete/PlaygroundProject/ConditionKeyPress.png)  
 *The Inspector of the Key Press Condition, with no Actions hooked*
 
 Conditions can be of many different types (collisions, triggers, the press of a key... see the sidebar for details) but they all share the Actions block, where the developer can hook the actions they wish to happen when the condition is verified. All **Conditions** are contained in the `/Scripts/Conditions` folder.
