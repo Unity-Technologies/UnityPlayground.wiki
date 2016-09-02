@@ -40,9 +40,9 @@
 * [Push With Button](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Push-With-Button)
 * [Rotate With Arrows](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Rotate-With-Arrows)
 
-### [Creation scripts]([Movement scripts](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Creation-Scripts))
+### Creation scripts
 * [Auto Object Spawner](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Auto-Object-Spawner)
 * [Object Shooter](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Object-Shooter)
 
-### [Destruction scripts]([Movement scripts](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Destruction-Scripts))
+### Destruction scripts
 * [Timed Self Destruct](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Timed-Self-Destruct)
