@@ -30,7 +30,7 @@
 * [Load Level](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Load-Level-Action)
 * [Teleport](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Teleport-Action)
 
-### [Movement scripts](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Movement-Scripts)
+### Movement scripts
 * [Auto Move](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Auto-Move)
 * [Auto Move Towards Player](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Auto-Move-Towards-Player)
 * [Auto Rotation](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Auto-Rotation)
