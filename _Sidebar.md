@@ -11,7 +11,6 @@
 ## Scripts
 
 ### [Attributes](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Attributes)
-#### Info
 * [Bullet](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Bullet-Attribute)
 * [Collectable](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Collectable-Attribute)
 * [Destroy For Score](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Destroy-For-Score-Attribute)
