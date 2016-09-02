@@ -37,7 +37,7 @@
 * [Camera Follow](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Camera-Follow)
 * [Jump](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Jump)
 * [Move With Arrows](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Move-With-Arrows)
-* [Push With Button](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Push-With-Buttons)
+* [Push With Button](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Push-With-Button)
 * [Rotate With Arrows](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Rotate-With-Arrows)
 
 ### [Creation scripts]([Movement scripts](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Creation-Scripts))
