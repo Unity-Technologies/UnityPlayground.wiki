@@ -3,7 +3,7 @@ Working together with the UI, the **Resource Attribute** transforms an object in
 ###Accumulating Resources
 When the Player touches an object that has a **Resource Attribute**, the object will be removed from the scene and will appear in the UI to symbolise the Player has picked it up. Collecting more resources of the same type will increment the counter in the UI.
 
-![Resource and the UI](https://dl.dropboxusercontent.com/u/4245674/VariousImages_DontDelete/PlaygroundProject/Resources%20Example.png)  
+![Resource and the UI](https://www.dropbox.com/s/q9uker1p5akxvpq/Resources%20Example.png)  
 *The UI showing two resources (0 Coins and 1 Key)*
 
 ###Spending/Consuming Resources
