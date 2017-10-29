@@ -39,8 +39,10 @@
 * [Camera Follow](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Camera-Follow)
 * [Jump](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Jump)
 * [Move With Arrows](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Move-With-Arrows)
+* [Patrol](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Patrol)
 * [Push With Button](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Push-With-Button)
 * [Rotate With Arrows](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Rotate-With-Arrows)
+* [Wander](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Wander)
 
 ### Creation scripts
 * [Auto Object Spawner](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Auto-Object-Spawner)
