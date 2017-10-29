@@ -1,6 +1,6 @@
 With the **Auto Object Spawner** you can randomly generate new gameObjects in an area one at a time. It can be useful for generating dangerous enemies or, with a very slow spawn rate, power-ups.
 
-![Auto Object Spawner](https://dl.dropboxusercontent.com/u/4245674/VariousImages_DontDelete/PlaygroundProject/Auto%20Object%20Spawner.png)
+![Auto Object Spawner](https://imgur.com/qrkVwfj.jpg)
 
 This script requires a BoxCollider2D to work, and it will spawn objects inside the collider (set it as trigger to avoid undesired collisions). To adjust the spawn area, use the Collider's Size property.
 
