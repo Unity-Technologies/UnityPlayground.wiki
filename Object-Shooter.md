@@ -1,6 +1,6 @@
 The **Object Shooter** allows a gameObject to spawn and shoot other objects.
 
-![Object Shooter](https://dl.dropboxusercontent.com/u/4245674/VariousImages_DontDelete/PlaygroundProject/Object%20Shooter.png)
+![Object Shooter](https://imgur.com/EeaCY11.jpg)
 
 Generated objects will always be propelled towards the object's local Y axis. However, you can control the direction of the shooting by creating a sub-object that you rotate in the desired direction.
 
