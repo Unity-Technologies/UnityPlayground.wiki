@@ -1,3 +1,5 @@
+![Playground Icon](https://imgur.com/DcTUvzn.jpg)
+
 # Contents
 * [Wiki home](https://github.com/UnityTechnologies/PlaygroundProject/wiki)
 * [Quick start](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Quick-Start)
@@ -13,7 +15,7 @@
 ### [Attributes](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Attributes)
 * [Bullet](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Bullet-Attribute)
 * [Collectable](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Collectable-Attribute)
-* [Destroy For Score](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Destroy-For-Score-Attribute)
+* [Destroy For Points](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Destroy-For-Points-Attribute)
 * [Health System](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Health-System-Attribute)
 * [Modify Health](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Modify-Health-Attribute)
 * [Resource](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Resource-Attribute)
