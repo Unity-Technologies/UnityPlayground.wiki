@@ -4,6 +4,6 @@ If the Player has enough of the specific Resource, the Resource will be consumed
 
 **Warning:** the name of the Resource must be exactly the one that the single object are using, otherwise the system will not find them.
 
-![Consume Resources](https://dl.dropboxusercontent.com/u/4245674/VariousImages_DontDelete/PlaygroundProject/ConsumeResourcesAction.png)
+![Consume Resources](https://imgur.com/43BGeJZ.jpg)
 
 Even though it's technically a Gameplay Action, this script can also have other Actions connected (effectively acting as a Condition script). The Actions are executed if the Resource is consumed.
