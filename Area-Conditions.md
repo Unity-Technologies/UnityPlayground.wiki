@@ -1,6 +1,6 @@
 **Area Conditions** are conditions script that require a Collider set as trigger to work. Whenever an object enters, exits, or stays in the trigger (depending on the type of the Condition, there are 3) the connected actions are performed.
 
-![Condition Stay in Area](https://dl.dropboxusercontent.com/u/4245674/VariousImages_DontDelete/PlaygroundProject/ConditionStayInArea.png)  
+![Condition Stay in Area](https://imgur.com/ro48RMF.jpg)  
 *The Inspector for the Stay in Area Condition*
 
 There are three types of Area Conditions:
