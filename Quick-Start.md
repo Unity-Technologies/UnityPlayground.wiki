@@ -1,6 +1,6 @@
 To use the project in a workshop, you just need to distribute the `/Assets` and `/ProjectSettings` folders to the students.
 
-The `/Assets` folder contains a readme file called `ScriptsExplanations.rtf` that explains what each scripts does in a one-liner. This file is intended as a quick-reference, to give the students a quick outlook of the possibilities at their disposal.
+The `/Assets` folder contains a readme file called `Readme.rtf` that explains what each scripts does in a one-liner. This file is intended as a quick-reference, to give the students a quick outlook of the possibilities at their disposal.
 Read more about scripting on the [Scripts](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Scripts) page.
 
 The `/Sprites` and `/Particles` folders contain graphic assets which could be used to compose the scene, but the developers are free to import new graphics if they so desire.
