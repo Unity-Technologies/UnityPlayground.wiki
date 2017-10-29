@@ -1,6 +1,6 @@
 Use this action to move objects around instantaneously. This could be useful in sports games, when after you score a point you want to restore the position of the players and the ball.
 
-![Teleport Action](https://dl.dropboxusercontent.com/u/4245674/VariousImages_DontDelete/PlaygroundProject/TeleportAction.png)
+![Teleport Action](https://imgur.com/toWdd1u.jpg)
 
 You can assign an object to perform the action on by assigning it to the Object to Move property. If you don't do it, the gameObject where the script is applied will be moved.
 
