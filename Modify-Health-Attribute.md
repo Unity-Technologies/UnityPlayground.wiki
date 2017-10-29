@@ -2,4 +2,4 @@
 
 The Health Change parameter can be positive, creating the effect of a 'medikit', or negative, creating a damaging object. A message will colour red or blue depending on the effects that the object will have on impact, like this:
 
-![Health System Comparison](https://dl.dropboxusercontent.com/u/4245674/VariousImages_DontDelete/PlaygroundProject/HealthSystemComparison.png)
+![Health System Comparison](https://imgur.com/eyJ8Uq7.jpg)
