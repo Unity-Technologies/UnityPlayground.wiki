@@ -7,4 +7,6 @@ The `/Sprites` and `/Particles` folders contain graphic assets which could be us
 
 Scripts are in the `/Scripts` folder, organised by category. Most of them should work out of the box, although some require objects to be tagged in a specific way to work. For instance, `/Attributes/HealthSystemAttribute.cs` requires the object to be tagged as "Player" in order to show the health in the UI (read more about them on the [Tags](https://github.com/UnityTechnologies/PlaygroundProject/wiki/Tags) page).
 
+### How To Video
+This is a quick walkthrough of how the project works. A bit outdated, but it's still valid.
 [HowTo Video](https://drive.google.com/open?id=0B1E6a0_U02JjdWh0R1d1LWJKa2M)
